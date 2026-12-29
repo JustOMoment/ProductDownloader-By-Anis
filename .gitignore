@@ -1,0 +1,72 @@
+# ==========================================
+# Python bytecode, caches, and build outputs
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==========================================
+# Virtual environments (must be recreated locally)
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+
+# ==========================================
+# Runtime data, scraped assets, and outputs
+# ==========================================
+downloads/
+output/
+local_htmls/
+data/
+
+# Safety nets for generated files anywhere in the project
+*.xlsx
+*.xls
+~$*.xlsx
+~$*.docx
+*.joblib
+feedback_dataset.json
+feedback_images/
+
+# ==========================================
+# Local debugging scripts & Romanian docs
+# ==========================================
+/debug_flanco.py
+/debug_page.py
+/test_specs.py
+/Tutorial_Product_Downloader_v2.docx
+/Tutorial_Product_Downloader_v2_PC_Nou.docx
+debug_*.txt
+*.log
+
+# ==========================================
+# Secrets, environment variables & credentials
+# ==========================================
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# ==========================================
+# Local caches (Playwright / Hugging Face / Torch)
+# ==========================================
+.cache/
+
+# ==========================================
+# OS & IDE files
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.tmp
