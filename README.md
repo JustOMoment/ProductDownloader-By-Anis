@@ -274,7 +274,7 @@ Rather than claiming manual authorship of every Python module, I share this proj
 
 ## Fun Fact
 
-> *"I don't particularly enjoy writing Python code, so I decided to let AI handle most of the typing while I stayed in charge of the vision, requirements, and testing. xD"*
+> *"I don't particularly enjoy writing Python code, so I decided to let AI handle most of the typing while I stayed in charge of the vision, requirements, and testing. :)) "*
 
 ---
 
@@ -303,7 +303,7 @@ Potential next steps (not yet implemented):
 ## Author & Credits
 
 - **Author:** Chakas Anis
-- **GitHub:** [@<JustOMoment>](https://github.com/<JustOMoment>)
+- **GitHub:** [@JustOMoment](https://github.com/JustOMoment)
 
 Built with Python, Playwright, OpenCLIP, Tesseract OCR, FFmpeg/Pillow, openpyxl, and AI-assisted development through Vibe Coding.
 
